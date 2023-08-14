@@ -26,5 +26,3 @@ si celle si est validé alors le dernier workflow se declanche qui deploira la n
 ### Sentry
 
 Après avoir créé un compte [Sentry](https://sentry.io/welcome/), créer un projet pour la plateforme Django. Le SENTRY_DSN sera disponible
-
-La journalisation Sentry peut être testée en naviguant vers `/sentry-debug/`, localement (avec `runserver` ou une image Docker) et sur l'application déployée
