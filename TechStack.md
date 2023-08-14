@@ -17,16 +17,24 @@ le deploiment sarticule autour de docker qui permet de compile une image du proj
 les pipeline de CI/CD sont integré au repo github sous la forme de workflow qui se declanche a la suite de certaine action predefinis
 
 
-on pourait resumer le STACK a 
+## on pourait resumer le STACK a 
 
 docker (application export)
+
 ubuntu (backend os)
-python (main frontend backend language)
+
+python (main backend language)
+
 django (framework backend) + html Template (frontend)
+
 django.testing  (extension of pytest)
+
 coverage (code coverage by test) 
+
 sentry (error management)
+
 github action (CI/CD)
+
 Render (web host)
 
 
