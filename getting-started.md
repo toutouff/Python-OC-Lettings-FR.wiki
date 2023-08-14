@@ -1,20 +1,22 @@
-## Docker
+# Demarrage rapide 
 
-### Lancement de l'application en local via la création d'une image Docker
+le site est concu pour fonctioner avec github si vous souhaiter le demarer rapidement deux option s'offre a vous 
 
-- Télécharger et installer [Docker](https://docs.docker.com/get-docker/)
+suiver l'etape d'instalation
+	clonage du repo 
+ensuite lancer le conteneur docker a l'aide de la comande 
+`docker-compose up`
 
-- Naviguer vers le répertoire du projet `cd /path/to/Python-OC-Lettings-FR`
+l'autre alternative si vous ne desirez pas developer et juste faire 'tourner' le projet est de 
+telecharger l'image depuis Docker hub 
 
-- Confirmer que le fichier *.env* nécessaire a bien été créé (voir [Variables d'environnement](#env))
+`docker pull tounecharp/oc_lettings`
 
-- Créer l'image `docker build -t <image-name> .` avec le nom de votre choix
+enfin lancer l'image a l'aide de docker 
 
-- Utiliser la commande `docker run --rm -p 8000 --env-file .env <image-name>`, en remplaçant *image-name* par le nom de l'image créée
+`docker run <nom_de_l_image> -P
 
-Vous pouvez accéder à l'application dans un navigateur via http://127.0.0.1:8000/
 
-### Lancement de l'application en local via l'utilisation d'une image sur DockerHub
 
 - Télécharger et installer [Docker](https://docs.docker.com/get-docker/)
 
