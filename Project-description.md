@@ -4,25 +4,24 @@
 
 ce projet est base sur un fork du repo suivant : 
 
-[Python-OC-Lettings-FR](https://github.com/OpenClassrooms-Student-Center/Python-OC-Lettings-FR) :
+[Python-OC-Lettings-FR](https://github.com/OpenClassrooms-Student-Center/Python-OC-Lettings-FR)
 
 
 1) Réduction de la dette technique
 
+ - Corriger la pluralisation des noms de modèles dans le site d'administration
 
-- Corriger la pluralisation des noms de modèles dans le site d'administration
+ - Créer 2 applications *lettings* et *profiles* pour séparer les fonctionnalités de l'application
 
-- Créer 2 applications *lettings* et *profiles* pour séparer les fonctionnalités de l'application
-
-- Développer une suite de tests
+ - Développer une suite de tests
 
 2) Ajout d'un pipeline CI/CD grace au github workflow/actions 
 
 	1) *Compilation* : exécuter le linting et la suite de tests (sur toutes les branches)
 
-	1) *Conteneurisation* : construire et push une image du site avec [Docker](https://www.docker.com) (si étape i. réussie, branche *master* uniquement)
+	2) *Conteneurisation* : construire et push une image du site avec [Docker](https://www.docker.com) (si étape i. réussie, branche *master* uniquement)
 
-	1) *Déploiement* : mettre en service le site avec render (si étape ii. réussie, branche *production* uniquement)
+	3) *Déploiement* : mettre en service le site avec render (si étape ii. réussie, branche *production* uniquement)
 
 3) Surveillance de l'application et suivi des erreurs via [Sentry](https://sentry.io/welcome/)
 
